@@ -1,7 +1,13 @@
 Account
 
 - Currency
+- Description
+
+BalanceUpdate
+
+- Account ID
 - Amount
+- Description
 
 Transaction
 
