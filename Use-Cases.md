@@ -10,9 +10,6 @@ Done:
 - Reconcile account
 - Update account reconciliation
 - Pull currency rates
-
-Other:
-
 - Drop transaction
 - Drop account
 - Drop reconciliation
@@ -20,6 +17,9 @@ Other:
 - List categories
 - Edit category
 - Drop category
+
+Other:
+
 - (Budget)
 - (Budget template)
 - (Target)
