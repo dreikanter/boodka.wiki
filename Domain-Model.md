@@ -3,12 +3,6 @@ Account
 - Currency
 - Description
 
-BalanceUpdate
-
-- Account ID
-- Amount
-- Description
-
 Transaction
 
 - Account ID
@@ -16,6 +10,11 @@ Transaction
 - Category
 - Description
 - Timestamp
+
+Transfer
+
+- From (withdraw Transaction ID)
+- To (deposit Transaction ID)
 
 PlannedTransaction
 
