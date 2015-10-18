@@ -35,3 +35,9 @@ Rate
 - Currency1
 - Currency2
 - Rate
+
+Category
+
+- Code
+- Title
+- Description
