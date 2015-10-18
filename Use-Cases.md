@@ -1,18 +1,38 @@
 ## Collect and manage data
 
+Done:
+
 - Add transaction (either earning or spending)
-- Drop transaction
+- Edit transaction
+- List accounts
 - Add account
-- Drop account
-- Set account total (correction)
+- Edit account
+- Reconcile account
+- Update account reconciliation
 - Pull currency rates
+
+Other:
+
+- Drop transaction
+- Drop account
+- Drop reconciliation
+- Add category
+- List categories
+- Edit category
+- Drop category
+- (Budget)
+- (Budget template)
 
 ## Report
 
-- List accounts
-- Show total amount of monies, calculated in specific currency
-- List transactions
-- Show total amount of spendings for week/month/year
-- Show total amount of earnings for week/month/year
-- Show spendings by category
-- Show currency rates
+- Overview
+  - List accounts
+  - Amount of money for each account
+  - Total amount for each currency
+  - Total amount, converted to each currency (`Account.pluck(:currency).unique`)
+- Transactions calendar (page per month)
+  - List of transactions for each month
+  - Total spendings for month
+  - Total earnings for month
+  - Balance
+  - Spendings distribution by category
