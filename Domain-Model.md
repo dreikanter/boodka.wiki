@@ -13,8 +13,13 @@ Transaction
 
 Transfer
 
-- From (withdraw Transaction ID)
-- To (deposit Transaction ID)
+- From Account ID
+- To Account ID
+- From Transaction ID
+- To Transaction ID
+- Amount
+- Currency
+- Description
 
 PlannedTransaction
 
