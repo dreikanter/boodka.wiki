@@ -22,6 +22,7 @@ Other:
 - Drop category
 - (Budget)
 - (Budget template)
+- (Target)
 
 ## Report
 
