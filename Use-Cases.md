@@ -1,23 +1,26 @@
 ## Collect and manage data
 
-- Manage accounts (list, create, update, delete)
-- Manage transactions (list, create, update, delete)
-- Manage transaction categories (list, create, update, delete)
+- Accounts (list, create, update, delete)
+- Transactions (list, create, update, delete)
+- Transaction categories (list, create, update, delete)
+- Transfers (list, create, delete)
 - Reconciliations (list, create, update, delete)
-- Pull currency rates
 
 Other:
 
-- (Budget)
-- (Budget template)
+- Planned transactions
+- Budget
+- Budget templates
 - (Target)
 
 ## Report
 
-- Total amount for each account
-- Total amount for each 
-- Total amount, converted to each account currency (`Account.pluck(:currency).unique`)
-- Monthly reports (with pagination):
-  - Full list of transactions
+- Overview
+  - Current amounts for each account
+  - Total amounts in each used currency
+  - Total amounts, converted to each used currency (`Account.pluck(:currency).unique`)
+  - Currency exchange rates
+- Monthly report
+  - Full list of transactions for the period
   - Total spendings and earnings
   - Spendings distribution by category
