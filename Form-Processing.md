@@ -46,3 +46,10 @@ rescue ValidationError
   render :edit
 end
 ```
+
+--
+
+FormObject:
+
+- Normalize ActionController::Params data for model create/update.
+- Group form parameters by model.
