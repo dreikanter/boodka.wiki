@@ -5,13 +5,9 @@
 - Transaction categories (list, create, update, delete)
 - Transfers (list, create, delete)
 - Reconciliations (list, create, update, delete)
-
-Other:
-
-- Planned transactions
 - Budget
-- Budget templates
-- (Target)
+- Planned transactions
+- Target
 
 ## Report
 
