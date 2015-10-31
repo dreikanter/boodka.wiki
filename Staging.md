@@ -20,3 +20,9 @@ To purge the DB:
 heroku pg:reset DATABASE --confirm=boodka-demo
 heroku run --app=boodka-demo rake db:migrate db:seed RAILS_ENV=production
 ```
+
+Log tail:
+
+```
+heroku logs -t --app=boodka-demo
+```
