@@ -26,3 +26,9 @@ Log tail:
 ```
 heroku logs -t --app=boodka-demo
 ```
+
+Rails console:
+
+```
+heroku run --app=boodka-demo rails c
+```
